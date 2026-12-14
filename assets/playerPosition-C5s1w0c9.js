@@ -1,1 +1,0 @@
-import{Ot as e}from"./MergeStatic-C9LhRyw3.js";var t=new e,n={heading:0,speed:0,grounded:!0,lastWallJumpAt:-1/0},r={climb:null};export{r as n,n as r,t};
